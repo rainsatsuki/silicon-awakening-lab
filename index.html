@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>硅基觉醒 · 造机实验室（第一幕）</title>
+  <meta name="description" content="霄个AI吃《硅基觉醒》配套网页实验室：从一颗开关到一块芯片，先预测、再动手、再解释。" />
+  <link rel="stylesheet" href="styles/precision_lab.css" />
+</head>
+<body>
+  <header class="lab-header">
+    <div class="brand-block">
+      <span class="brand-led" aria-hidden="true"></span>
+      <span class="brand-index">硅基觉醒 · 第一幕</span>
+      <span class="brand-title">造机实验室</span>
+      <span class="brand-sub">从一颗开关到一块芯片（EP01–EP06）· 配合视频食用</span>
+    </div>
+    <div class="header-controls">
+      <button id="btn-test" class="btn btn-primary btn-sm" data-action="lab:open-test">小测验</button>
+      <button id="btn-bom" class="btn btn-ghost btn-sm" data-action="lab:open-bom">想动手？元件清单</button>
+      <button id="btn-sound" class="btn btn-ghost btn-sm" data-action="lab:toggle-sound">音效：开</button>
+    </div>
+  </header>
+
+  <nav id="mission-nav" class="mission-nav" aria-label="第一幕关卡"></nav>
+
+  <main class="lab-main">
+    <section id="stage-panel" class="panel" aria-live="polite"></section>
+    <aside id="guide-panel" class="panel" aria-live="polite"></aside>
+  </main>
+
+  <div id="lab-modal" class="modal-backdrop" role="dialog" aria-modal="true">
+    <div id="lab-modal-window" class="modal-window"></div>
+  </div>
+
+  <script src="sim/audio_fx.js"></script>
+  <script src="sim/physics_sim.js"></script>
+  <script src="sim/quiz_bank.js"></script>
+  <script src="sim/core.js"></script>
+  <script src="sim/missions/m1_binary_ohm.js"></script>
+  <script src="sim/missions/m2_doping.js"></script>
+  <script src="sim/missions/m3_pn_junction.js"></script>
+  <script src="sim/missions/m4_bjt.js"></script>
+  <script src="sim/missions/m5_mosfet.js"></script>
+  <script src="sim/missions/m6_logic_chip.js"></script>
+</body>
+</html>
